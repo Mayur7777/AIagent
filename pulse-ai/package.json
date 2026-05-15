@@ -1,0 +1,9 @@
+{
+  "name": "pulse-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash dev.sh",
+    "test": "node tests/test-proxy.js"
+  }
+}

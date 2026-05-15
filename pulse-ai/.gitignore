@@ -1,0 +1,8 @@
+node_modules/
+pulse.db
+pulse.db-shm
+pulse.db-wal
+/tmp/pulse-alert.json
+.env
+.next/
+*.log
